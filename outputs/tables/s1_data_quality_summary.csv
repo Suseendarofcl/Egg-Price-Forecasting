@@ -1,0 +1,9 @@
+Issue,Count,% of Raw Rows
+Total raw rows collected,4621,100%
+Missing Egg_Price values,159,3.44%
+Exact duplicate rows,51,1.10%
+Invalid entries (price <= 0),13,0.28%
+Inconsistent Zone-name spellings,24 distinct strings for 6 real zones,-
+Non-standard date formats,45,0.97%
+"Statistical outliers flagged (IQR, per zone)",174,3.77%
+Near-duplicate Zone+Date keys (surface after exact dedup),4,0.09%

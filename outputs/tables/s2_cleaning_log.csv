@@ -1,0 +1,9 @@
+Step,Rows_After_Step,Detail
+Raw rows collected,4621,
+1. Removed exact duplicate rows,4570,-51 rows
+2. Standardised Zone text,4570,24 spellings -> 6 zones
+"3. Parsed Date (ISO, DD-MM-YYYY, DD/MM/YYYY, YYYY.MM.DD)",4570,0 rows failed to parse
+4. Converted invalid (<= 0) prices to missing,4570,13 invalid -> NaN (172 missing in total)
+5. Time-based interpolation within each zone,4570,missing after imputation: 0
+6. Collapsed same Zone+Date rows by averaging,4566,-4 rows
+7. Outlier treatment (IQR per zone x outbreak cross-check),4566,"179 flagged: 165 winsorised, 14 kept as genuine shocks"

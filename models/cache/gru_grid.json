@@ -1,0 +1,44 @@
+[
+ {
+  "units": 16,
+  "dropout": 0.0,
+  "Validation_MAE": 5.7889087870581815,
+  "Best_epoch": 9,
+  "Parameters": 1921
+ },
+ {
+  "units": 16,
+  "dropout": 0.2,
+  "Validation_MAE": 5.622336885678556,
+  "Best_epoch": 52,
+  "Parameters": 1921
+ },
+ {
+  "units": 32,
+  "dropout": 0.0,
+  "Validation_MAE": 5.875349735812312,
+  "Best_epoch": 23,
+  "Parameters": 5345
+ },
+ {
+  "units": 32,
+  "dropout": 0.2,
+  "Validation_MAE": 5.6922472694553665,
+  "Best_epoch": 13,
+  "Parameters": 5345
+ },
+ {
+  "units": 64,
+  "dropout": 0.0,
+  "Validation_MAE": 5.692740499624719,
+  "Best_epoch": 8,
+  "Parameters": 16801
+ },
+ {
+  "units": 64,
+  "dropout": 0.2,
+  "Validation_MAE": 5.675284525813412,
+  "Best_epoch": 11,
+  "Parameters": 16801
+ }
+]

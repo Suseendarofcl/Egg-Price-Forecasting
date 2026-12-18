@@ -1,0 +1,9 @@
+Event_ID,Zone,Start_Date,End_Date,Event_Type,Price_Direction
+EV01,Namakkal,2024-10-01,2024-10-20,Avian influenza / disease-related market shock,down
+EV02,Delhi,2024-12-08,2024-12-26,Avian influenza / disease-related market shock,up
+EV03,Mumbai,2025-03-30,2025-04-07,Avian influenza / disease-related market shock,up
+EV04,Chennai,2025-05-12,2025-05-16,Avian influenza / disease-related market shock,up
+EV05,Hyderabad,2025-09-08,2025-09-26,Avian influenza / disease-related market shock,down
+EV06,Namakkal,2025-11-01,2025-11-21,Avian influenza / disease-related market shock,up
+EV07,Mumbai,2026-03-18,2026-03-22,Avian influenza / disease-related market shock,up
+EV08,Hyderabad,2026-04-08,2026-04-18,Avian influenza / disease-related market shock,down

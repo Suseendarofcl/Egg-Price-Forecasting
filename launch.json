@@ -1,0 +1,133 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "REVIEW 3 - Run model pipeline (steps 1-5)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_review3.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "REVIEW 3 - Run model pipeline + retrain GRU (needs TensorFlow)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_review3.py",
+      "args": [
+        "--retrain-gru"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "REVIEW 3 - Launch forecasting app (Streamlit)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": [
+        "run",
+        "app.py"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "REVIEW 3 - Command-line forecast (Namakkal, 7 days)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/forecast.py",
+      "args": [
+        "--zone",
+        "Namakkal",
+        "--days",
+        "7"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - Run ALL sections (regenerate dataset)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - Run ALL sections on existing data/raw (live NECC data)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_all.py",
+      "args": [
+        "--no-gen"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 0 - Generate dataset",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s0_generate_dataset.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 1 - Data Quality Assessment",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s1_data_quality.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 2 - Preprocessing and Cleansing",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s2_preprocessing.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 4 - Data Integration (run before 3)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s4_data_integration.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 3 - Transformation and Feature Engineering",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s3_feature_engineering.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 5 - Exploratory Data Analysis",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s5_eda.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 6 - Key Insights and Interpretation",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s6_insights.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Review 2 - 7 - Export Excel workbook",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/src/s7_export_workbook.py",
+      "cwd": "${workspaceFolder}/src",
+      "console": "integratedTerminal"
+    }
+  ]
+}

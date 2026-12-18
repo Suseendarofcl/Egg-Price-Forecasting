@@ -1,0 +1,5 @@
+Source,Join_Key,Source_Rows,Missing_Before,Missing_After
+Maize / feed price (Agmarknet-style),Date,761,15,0
+Diesel / fuel price (PPAC-style),Date,761,8,0
+"Weather - Temperature, Humidity (IMD-style)",Date + Zone,4566,120,0
+Bird-flu outbreak windows (DAHD-style),"Date in window, per Zone",8,0,0

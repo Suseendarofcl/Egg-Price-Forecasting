@@ -1,0 +1,14 @@
+Feature,Train_Mean,Train_Std
+Maize_Price,2276.2027,66.7222
+Diesel_Price,91.0725,0.7549
+Temperature,26.8635,5.051
+Humidity,55.0104,11.095
+Price_lag1,532.6326,32.1927
+Price_lag7,532.1556,32.2315
+Price_lag14,531.6031,32.32
+Price_lag30,530.4424,32.2162
+Rolling_mean_7,532.3942,31.4901
+Rolling_std_7,6.3957,3.5633
+Rolling_mean_30,531.5069,30.9744
+Month_sin,0.0022,0.7256
+Month_cos,0.1866,0.6623

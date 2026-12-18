@@ -1,0 +1,3 @@
+Subset,Rows,Used_For
+Zone-specific subset - Namakkal only,761,"single-zone volatility, decomposition, ACF/PACF (Section 5)"
+"Festival-season subset - Oct-Dec, all zones",1104,seasonal demand behaviour vs rest of year

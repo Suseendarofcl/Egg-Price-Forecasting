@@ -1,0 +1,12 @@
+{
+  "python.analysis.extraPaths": ["${workspaceFolder}/src"],
+  "python.terminal.activateEnvironment": true,
+  "terminal.integrated.env.windows": { "PYTHONPATH": "${workspaceFolder}/src" },
+  "terminal.integrated.env.linux": { "PYTHONPATH": "${workspaceFolder}/src" },
+  "terminal.integrated.env.osx": { "PYTHONPATH": "${workspaceFolder}/src" },
+  "jupyter.notebookFileRoot": "${workspaceFolder}/notebooks",
+  "files.exclude": { "**/__pycache__": true, "**/.ipynb_checkpoints": true },
+  "editor.rulers": [100],
+  "[python]": { "editor.formatOnSave": false, "editor.tabSize": 4 },
+  "[csv]": { "editor.wordWrap": "off" }
+}

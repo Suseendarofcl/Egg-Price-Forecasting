@@ -1,0 +1,8 @@
+Validation_Check,Result
+Rows x columns,"4,566 x 3"
+Missing values,0
+Duplicate Zone+Date keys,0
+Non-numeric or non-positive prices,0
+Zones,"Bengaluru, Chennai, Delhi, Hyderabad, Mumbai, Namakkal"
+Date range,2024-08-01 -> 2026-08-31
+Rows per zone,"Bengaluru=761, Chennai=761, Delhi=761, Hyderabad=761, Mumbai=761, Namakkal=761"
